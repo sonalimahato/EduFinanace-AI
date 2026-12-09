@@ -129,6 +129,13 @@ celerybeat.pid
 
 # Environments
 .env
+
+# EduFinance AI full-stack app
+backend/edufinance.db
+backend/edufinance.db-*
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
 .venv
 env/
 venv/
