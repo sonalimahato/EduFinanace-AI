@@ -7,8 +7,7 @@
  
 > The backend runs on a free tier, so the first request can take 30 to 60 seconds.
  
-![Dashboard](<img width="932" height="512" alt="image" src="https://github.com/user-attachments/assets/139794b5-b425-4884-9603-c5fa46fbf3e6" />
-)
+![Dashboard](<img width="932" height="512" alt="image" src="https://github.com/user-attachments/assets/139794b5-b425-4884-9603-c5fa46fbf3e6" />)
  
 ## 📌 Problem
  
