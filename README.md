@@ -2,7 +2,7 @@
  
 > AI-powered scholarship and loan guidance for students from low-income families.
  
-**🌐 Live demo:** [Edufinance-AI.YOUR-APP.vercel.app](https://edu-finanace-ai.vercel.app)
+**🌐 Live demo:** [Edufinance-AI.vercel.app](https://edu-finanace-ai.vercel.app)
 **⚙️ API docs:** [BACKEND.onrender.com/docs](https://edufinanace-ai.onrender.com/docs)
  
 > The backend runs on a free tier, so the first request can take 30 to 60 seconds.
